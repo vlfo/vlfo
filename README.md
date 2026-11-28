@@ -1,23 +1,37 @@
 
+<h1 align="center">Fulvo</h1>
 
-`Fulvo`
-
-hi, i'm fulvo
-
-![](https://komarev.com/ghpvc/?username=MadeByFulvo&color=blue)
-[![Merged PRs](https://img.shields.io/badge/Merged%20PRs-View%20All-blue)](https://github.com/pulls?q=is%3Apr+author%3Af7lvo+is%3Amerged)
-
-```Languages```
-
-[![My Skills](https://skillicons.dev/icons?i=python,typescript,html,css,javascript,kotlin)](https://skillicons.dev)
-
-```Open Source```
-
-[![Merged PRs](https://img.shields.io/badge/Merged%20PRs-View-blue?logo=github)](https://github.com/pulls?q=is%3Apr+author%3Af7lvo+is%3Amerged)
-[![Open PRs](https://img.shields.io/badge/Open%20PRs-View-blue?logo=github)](https://github.com/pulls?q=is%3Apr+author%3Af7lvo+is%3Aopen)
-[![Closed PRs](https://img.shields.io/badge/Closed%20PRs-View-blue?logo=github)](https://github.com/pulls?q=is%3Apr+author%3Af7lvo+is%3Aclosed)
-[![Issues](https://img.shields.io/badge/My%20Issues-View-blue?logo=github)](https://github.com/issues?q=author%3Af7lvo)
+<p align="center">
+  Hobby Developer and Open Source Contributor
+</p>
 
 
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=MadeByFulvo&theme=dark)](https://github.com/MadeByFulvo)
+---
+
+### Technologies
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Rust.svg" width="48" alt="Rust" />
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Python-Dark.svg" width="48" alt="Python" />
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/TypeScript.svg" width="48" alt="TypeScript" />
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/JavaScript.svg" width="48" alt="JavaScript" />
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/HTML.svg" width="48" alt="HTML" />
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/CSS.svg" width="48" alt="CSS" />
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/VSCode-Dark.svg" width="48" alt="VS Code" />
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Git.svg" width="48" alt="Git" />
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/SQLite.svg" width="48" alt="SQLite" />
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Redis-Dark.svg" width="48" alt="Redis" />
+</p>
+
+### Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=MadeByFulvo&show_icons=true&include_all_commits=true&bg_color=000000&title_color=ffffff&text_color=ffffff&icon_color=ffffff&border_color=303030&border_radius=10&hide_title=true&show=prs_merged" alt="GitHub Statistics" />
+</p>
+
+---
+
+<p align="center">
+  <sub>primarily focusing on python and rust related projects</sub>
+</p>
