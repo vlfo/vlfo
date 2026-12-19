@@ -2,7 +2,7 @@
 <h1 align="center">vflvo</h1>
 
 <p align="center">
-  Hobby Developer and Open Source Contributor
+  Developer Hobbyist and Open Source Contributor
 </p>
 
 
