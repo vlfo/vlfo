@@ -9,16 +9,6 @@
 
 ---
 
-### Featured project
-
-**[DVD Screensaver](https://github.com/vflvo/dvd-screensaver)**
-
-The classic bouncing DVD logo, recreated in Rust with customizable motion and a persistent corner-hit counter.
-
-[<img src="https://raw.githubusercontent.com/vflvo/dvd-screensaver/main/dvd-screensaver.gif" width="360" alt="DVD Screensaver demo" />](https://github.com/vflvo/dvd-screensaver)
-
-[Download](https://github.com/vflvo/dvd-screensaver/releases) · [Star on GitHub](https://github.com/vflvo/dvd-screensaver)
-
 ### Technologies
 
 <p align="center">
