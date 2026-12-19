@@ -24,6 +24,24 @@
   <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Redis-Dark.svg" width="48" alt="Redis" />
 </p>
 
+### Tools & Libraries
+
+<p align="center">
+  <b>Rust</b><br/>
+  <code>Cargo</code> · <code>rustup</code> · <code>Macroquad</code> · <code>Ratatui</code> · <code>Crossterm</code><br/>
+  <code>Serde</code> · <code>serde_json</code> · <code>reqwest</code> · <code>tiny_http</code> · <code>image</code> · <code>rand</code>
+</p>
+
+<p align="center">
+  <b>Python &amp; JavaScript</b><br/>
+  <code>pip</code> · <code>discord.py</code> · <code>Flask</code> · <code>Node.js</code> · <code>npm</code> · <code>discord.js</code>
+</p>
+
+<p align="center">
+  <b>Development &amp; Hosting</b><br/>
+  <code>GitHub</code> · <code>Cloudflare</code> · <code>Vercel</code> · <code>Render</code> · <code>Obsidian</code>
+</p>
+
 ### Statistics
 
 <p align="center">
