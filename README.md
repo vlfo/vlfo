@@ -1,5 +1,6 @@
 
 <h1 align="center">vlfo</h1>
+<p align="center"><b>/viː ɛl ɛf oʊ/</b> <i>(vee-el-eff-oh)</i></p>
 
 <p align="center">
   Developer Hobbyist and Open Source Contributor
