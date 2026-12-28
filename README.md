@@ -6,8 +6,6 @@
 
 <p align="center">
   Developer and open-source contributor.
-  <br />
-  Building software, experimenting with ideas, and learning by making things.
 </p>
 
 ---
@@ -33,6 +31,3 @@
 
 ---
 
-<p align="center">
-  <sub>Always building. Always learning.</sub>
-</p>
