@@ -26,7 +26,8 @@
 ### GitHub
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=vlfo&show_icons=true&bg_color=000000&title_color=ffffff&text_color=ffffff&icon_color=ffffff&border_color=303030&border_radius=10&hide_title=true&hide_rank=true&show=prs_merged" alt="GitHub statistics" />
+  <img src="https://github-readme-stats.vercel.app/api?username=vlfo&show_icons=true&hide_border=true&bg_color=00000000&text_color=FFFFFF&icon_color=FFFFFF&include_all_commits=true&count_private=true&rank_icon=github" height="180" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vlfo&layout=compact&hide_border=true&bg_color=00000000&text_color=FFFFFF&langs_count=6" height="180" />
 </p>
 
 ---
