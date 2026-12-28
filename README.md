@@ -26,8 +26,8 @@
 ### GitHub
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=vlfo&show_icons=true&hide_border=true&bg_color=00000000&text_color=FFFFFF&icon_color=FFFFFF&include_all_commits=true&count_private=true&rank_icon=github" height="180" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vlfo&layout=compact&hide_border=true&bg_color=00000000&text_color=FFFFFF&langs_count=6" height="180" />
+  <img src="https://github-stats-extended.vercel.app/api?username=vlfo&show_icons=true&hide_border=true&bg_color=00000000&text_color=FFFFFF&icon_color=FFFFFF&title_color=FFFFFF&include_all_commits=true&rank_icon=github" height="180" alt="GitHub statistics" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=vlfo&layout=compact&hide_border=true&bg_color=00000000&text_color=FFFFFF&title_color=FFFFFF&langs_count=6" height="180" alt="Most used languages" />
 </p>
 
 ---
